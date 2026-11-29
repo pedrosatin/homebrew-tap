@@ -5,7 +5,7 @@
 class TtvTui < Formula
   desc "Browse and watch Twitch in the terminal"
   homepage "https://github.com/pedrosatin/ttv-tui"
-  version "0.10.3"
+  version "0.11.0"
   license "MIT"
 
   depends_on "mpv"
@@ -13,16 +13,16 @@ class TtvTui < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_darwin_amd64.tar.gz"
-      sha256 "1d83eb09f896db8f1d4da38b59c97260ffa7d5ddfd8585a030a417acec174718"
+      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_darwin_amd64.tar.gz"
+      sha256 "f94a1c8e9038849c40383d94e57d8485207fb27c19dfbdc77cbda89de5deece5"
 
       define_method(:install) do
         bin.install "ttv-tui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_darwin_arm64.tar.gz"
-      sha256 "3e2a13a8e7ba7d5efccf5ee83f2b21c20682e49e49faec1c0446dcd781962436"
+      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_darwin_arm64.tar.gz"
+      sha256 "17ac4e8a3296e9373751fa42090c9d885f92810c336c1b4981e32657dc02c121"
 
       define_method(:install) do
         bin.install "ttv-tui"
@@ -32,15 +32,15 @@ class TtvTui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_linux_amd64.tar.gz"
-      sha256 "f4e29e798da953f85fcd50ca94f6c52b6676c1754e8955c0e4a87d35717db5f7"
+      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_linux_amd64.tar.gz"
+      sha256 "3c9f1a5bbc1f423d9f53c4c176f8dc16db073103e9a8543925f3c6f65526bd9f"
       define_method(:install) do
         bin.install "ttv-tui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.10.3/ttv-tui_0.10.3_linux_arm64.tar.gz"
-      sha256 "ac6c11788c3b1b1b17972c14be3ed051bd7953ffac565d4c210af3bcca878091"
+      url "https://github.com/pedrosatin/ttv-tui/releases/download/v0.11.0/ttv-tui_0.11.0_linux_arm64.tar.gz"
+      sha256 "83af7e03cef9537f9aa908b100b7f65df4aba1104a10a5664701fab92dcf41a2"
       define_method(:install) do
         bin.install "ttv-tui"
       end
